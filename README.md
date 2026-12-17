@@ -1,4 +1,4 @@
-# Tech Properties: August 2023 Sales Performance Analysis
+# TECH PROPERTIES: AUGUST 2023 SALES PERFORMANCE ANALYSIS
 
 An Excel-based analysis of lead-to-sale conversion for **Tech Properties**, a real estate company specializing in land and property sales across Nigeria. The project examines August 2023 sales data to understand what drives conversion and where the sales funnel can be improved.
 
