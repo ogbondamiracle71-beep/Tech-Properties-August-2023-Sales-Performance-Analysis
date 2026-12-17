@@ -149,8 +149,8 @@ Assess the effect of each of the following on the **conversion rate (CR)**:
 
 ## Author
 
-**[Your Name]**
-[LinkedIn](https://linkedin.com/in/your-profile) · [Email](mailto:your.email@example.com)
+**[Ogbonda, Miracle Chizim]**
+[LinkedIn](https://linkedin.com/in/Miracle_Ogbonda) · [Email](mailto:ogbondamiracle71@gmail.com)
 
 ---
 
